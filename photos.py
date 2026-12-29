@@ -8,7 +8,7 @@ Where photos come from, in this order:
   2. Open Icecat (free), looked up by brand + model number.
   3. Nothing: the TV keeps its single 21st Century photo.
 
-Author: Lex Dacs
+Author: Alexe Dacurro
 """
 from __future__ import annotations
 
