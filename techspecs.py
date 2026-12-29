@@ -5,11 +5,11 @@ Each brand words its specs a little differently, so every field has a few label 
 Lines that don't match any field are kept in "notes" so nothing is lost.
 To teach it a new label, add a pattern to RULES below.
 
-Author: Lex Dacs
+Author: Alexe Dacurro
 """
 from __future__ import annotations
 
-__author__ = "Lex Dacs"
+__author__ = "Alexe Dacurro"
 
 import re
 
