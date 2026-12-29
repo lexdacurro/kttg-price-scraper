@@ -1,6 +1,6 @@
 # Kirk The TV Guy Product Sync
 
-**Author:** Lex Dacs
+**Author:** Alexe Dacurro (disenyo.studio)
 
 This tool keeps the Kirk The TV Guy shop up to date. It does three jobs:
 
