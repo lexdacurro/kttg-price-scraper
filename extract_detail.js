@@ -1,5 +1,5 @@
 () => {
-  // Author: Lex Dacs
+  // Author: Alexe Dacurro
   const clean = (s) => (s || '').replace(/ /g, ' ').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
   const txt = (e) => (e ? e.textContent.replace(/\s+/g, ' ').trim() : '');
   const body = document.body.innerText;
