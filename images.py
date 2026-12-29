@@ -2,11 +2,11 @@
 
 Used by `python kirk_sync.py optimize-images`. Needs Pillow (pip install -r requirements.txt).
 
-Author: Lex Dacs
+Author: Alexe Dacurro
 """
 from __future__ import annotations
 
-__author__ = "Lex Dacs"
+__author__ = "Alexe Dacurro"
 
 import io
 from pathlib import Path
