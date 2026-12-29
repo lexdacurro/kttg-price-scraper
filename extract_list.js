@@ -1,5 +1,5 @@
 () => {
-  // Author: Lex Dacs
+  // Author: Alexe Dacurro 
   const txt = (e) => (e ? e.textContent.replace(/\s+/g, ' ').trim() : '');
   const out = [];
   const seen = new Set();
