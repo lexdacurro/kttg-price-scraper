@@ -1,6 +1,6 @@
 # Kirk The TV Guy Product Sync: full reference
 
-**Author:** Lex Dacs
+**Author:** Alexe Dacurro (disenyo.studio)
 
 Every option and setting in detail. For everyday use, start with README.md.
 
