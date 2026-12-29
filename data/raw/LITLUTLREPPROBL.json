@@ -1,0 +1,47 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=LITLUTLREPPROBL&page=products&searchcode=N",
+ "title": "Lutron L-REPPRO-BL | BLACK (Works with RA2 Select / RA3 Systems) Wireless Auxiliary Repeater",
+ "part21": "LITLUTLREPPROBL",
+ "manufacturer": "Lutron",
+ "mfr_pn": "L-REPPRO-BL",
+ "ship_weight": "2",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/l-reppra.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/l-reppra.png",
+ "brand_url": "www.lutron.com",
+ "specs_text": "Lutron L-REPPRO-BL | RA2 Select Auxiliary Repeater Black\nRegulatory Approvals\ncULus Listed\nFCC approved. Complies with the limits of a Class B digital device, pursuant to Part 15 of the FCC rules\nIC certified\nCOFETEL certified (Q3 2017)\nPower\n5 V- 100 mA\nPower Supply (included): 5 V- 550 mA, cable length 6 ft (1.83 m)\nTypical Power Consumption\nLutron wireless repeater: 0.45 W\nTest Conditions: LED on, powered by the 5 V- adapter\nEnvironment\nAmbient operating temperature:\n32 \u00b0F to 104 \u00b0F (0 \u00b0C to 40 \u00b0C)\n0% to 90% humidity, non-condensing\nIndoor use only\nCommunications\nAll devices must be located within 30 ft (9 m) of a repeater\nAll repeaters must be within 60 ft (18 m) of another repeater\nSystem devices operate on frequencies between 431.0 MHz to 437 MHz\nProtection\nTested to withstand electrostatic discharge without damage or memory loss in accordance with IEC 61000-4-2\nTested to withstand surge voltages without damage or loss of operation, in accordance with IEEE C62.41-1991\nPower Failure Memory\nShould power be interrupted, the wireless repeater will return to its previous state when power is restored\nConnections\nUSB (power only)",
+ "features_text": "Expands RF range\nEasily adds to an existing system through the Lutron App or system software\nCan add up to four Wireless Repeaters per system\nWorks with RA2 Select and RadioRA 2 systems",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li> Expands RF range<br>\n</li><li> Easily adds to an existing system through the Lutron App or system software<br>\n</li><li> Can add up to four Wireless Repeaters per system<br>\n</li><li> Works with RA2 Select and RadioRA 2 systems<br>\n</li></font></ul><p></p>",
+ "overview_text": "The Lutron wireless repeater allows for the wireless range expansion of your Lutron lighting control system for whole house coverage. Lutron wireless repeaters extend the range of Radio Frequency (RF) signals that are sent between devices. Up to four wireless repeaters can be added to extend the RF range for larger system applications. Each wireless repeater has an RF range of 30 ft, covering an area of approximately 2500 sq ft.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">The Lutron wireless repeater allows for the wireless range  expansion of your Lutron lighting control system for whole  house coverage.  Lutron wireless repeaters extend the range of Radio  Frequency (RF) signals that are sent between devices.  Up to four wireless repeaters can be added to extend the  RF range for larger system applications. Each wireless  repeater has an RF range of 30 ft, covering an area  of approximately 2500 sq ft. </font></p><p></p>",
+ "overview_paragraphs": [
+  "The Lutron wireless repeater allows for the wireless range expansion of your Lutron lighting control system for whole house coverage. Lutron wireless repeaters extend the range of Radio Frequency (RF) signals that are sent between devices. Up to four wireless repeaters can be added to extend the RF range for larger system applications. Each wireless repeater has an RF range of 30 ft, covering an area of approximately 2500 sq ft."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Expands RF range",
+  "Easily adds to an existing system through the Lutron App or system software",
+  "Can add up to four Wireless Repeaters per system",
+  "Works with RA2 Select and RadioRA 2 systems"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$148.24",
+  "Suggested Retail:\t$252.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21",
+  "$129.11",
+  "$129.11",
+  "$67.35",
+  "$251.00",
+  "$154.41"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:30:38"
+}

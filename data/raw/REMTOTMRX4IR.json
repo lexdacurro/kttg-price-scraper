@@ -1,0 +1,43 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=REMTOTMRX4IR&page=products&searchcode=N",
+ "title": "URC MRX-4IR | Total Control Lite - Wired/Wireless IR Extender* Special Order",
+ "part21": "REMTOTMRX4IR",
+ "manufacturer": "Universal Remote",
+ "mfr_pn": "MRX-4IR",
+ "ship_weight": "2",
+ "dimensions": "H:0.90 x W:3.74 x D:2.80",
+ "image": "https://21stcenturydist.com/wce/mrx-4ira.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/mrx-4ira_SO.png",
+ "brand_url": "www.universalremote.com",
+ "specs_text": "Total Control MRX4IR | IP to IR WiFi/LAN Base Station\nURC Total Control Links\nProgram Guide\n\"How-To\" Videos\nOffsite Program Guide\nSpecs\n1 x 10/100 Ethernet port\nWi-Fi: 2.4 GHz\n4 x IR outputs (one adjustable, three fixed)\n12-Volt AC external power supply\nDimensions: 3.7\" (94mm) W x 0.9\" (22.8mm) H x 2.8\" (71.1mm) D\nWeight: 0.2 lbs. (0.09 kg)\nWarranty: Two year limited warranty",
+ "features_text": "Converts IP commands to IR\nDelivers seamless integration for wall-mount TVs and ceiling-mount projectors\nIdeal for applications where CAT5 or a larger base station is not feasible\nConnects to network via Wi-Fi or wired LAN connection\nURC Total Control advanced network system controller required for operation",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Converts IP commands to IR<br>\n</li><li>Delivers seamless integration for wall-mount TVs and ceiling-mount projectors<br>\n</li><li>Ideal for applications where CAT5 or a larger base station is not feasible<br>\n</li><li>Connects to network via Wi-Fi or wired LAN connection<br>\n</li><li>URC Total Control advanced network system controller required for operation<br>\n</li></font></ul><p></p>",
+ "overview_text": "Compact base station receives commands from Total Control primary system controller and relays them to other devices in the system. This enables control of the integrated components (such as TVs or projectors) using integrated Total Control user interfaces. It communicates over the network via Wi-Fi or wired LAN connection.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">Compact base station receives commands from Total Control primary system controller and relays them to other devices in the system. This enables control of the integrated components (such as TVs or projectors) using integrated Total Control user interfaces. It communicates over the network via Wi-Fi or wired LAN connection. </font></p><p></p>",
+ "overview_paragraphs": [
+  "Compact base station receives commands from Total Control primary system controller and relays them to other devices in the system. This enables control of the integrated components (such as TVs or projectors) using integrated Total Control user interfaces. It communicates over the network via Wi-Fi or wired LAN connection."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Converts IP commands to IR",
+  "Delivers seamless integration for wall-mount TVs and ceiling-mount projectors",
+  "Ideal for applications where CAT5 or a larger base station is not feasible",
+  "Connects to network via Wi-Fi or wired LAN connection",
+  "URC Total Control advanced network system controller required for operation"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$185.00",
+  "Suggested Retail:\t$350.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:30:53"
+}

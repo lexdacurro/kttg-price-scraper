@@ -1,0 +1,49 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=LITLUTRRDHN6BRLWH&page=products&searchcode=N",
+ "title": "Lutron RRD-HN6BRL-WH | WHITE Hybrid Keypad (Works with RA3 Systems)",
+ "part21": "LITLUTRRDHN6BRLWH",
+ "manufacturer": "Lutron",
+ "mfr_pn": "RRD-HN6BRL-WH",
+ "ship_weight": "1",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/rrdhn6brlwha.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/rrdhn6brlwha.png",
+ "brand_url": "www.lutron.com",
+ "specs_text": "Lutron RRD-HN6BRL-WH | Hybrid Neutral 6 Button Keypad, White\nPower: 120 V~ 50/60 Hz\nTypical Power Consumption: 0.75 W (Test conditions: load is off, all backlights on medium intensity, two LEDs on (two presets active), keypad powered at 120 V~)\nRegulatory Approvals: UL, cUL, NOM, FCC, IC, COFETEL\nEnvironment: Ambient operating temperature: 32 \u00b0F to 104 \u00b0F (0 \u00b0C to 40 \u00b0C), 0% to 90% humidity, non-condensing. Indoor use only.\nCommunications: C-L\u00ae Hybrid Keypads communicate with the system through Radio Frequency (RF) and must be located within 30 ft (9 m) of a repeater. Remote dimmers are not required to be within a specific range of a repeater. System devices operate on frequencies between 431.0 MHz and 437.0 MHz.\nESD Protection: Tested to withstand electrostatic discharge without damage or memory loss, in accordance with IEC 61000-4-2.\nSurge Protection: Tested to withstand surge voltages without damage or loss of operation, in accordance with IEEE C62.41-1991 Recommended Practice on Surge Voltages in Low-Voltage AC Power Circuits.\nPower Failure: Power failure memory: should power be interrupted, the control will return to its previous state when power is restored.\nMounting: Requires a U.S. wallbox. 31/2 in (89 mm) deep recommended, 21/4 in (57 mm) deep minimum. If mounting one control above another, leave at least 41/2 in (114 mm) vertical space between them.\nMultiple-Location Wiring: Uses conventional 3-way and 4-way wiring. RD-RD dimmer needs to be installed to control from another location.",
+ "features_text": "Keypad buttons are programmable to select scene or room preset levels or positions.\nAt the press of a keypad button, lights fade ON or OFF to desired levels and shades/ draperies open or close to desired positions.\nAdjustable backlight intensity.\nPrepaid engraving included. Redeemable for one engraved Replacement Button Kit.\nInternal dimmer is assigned to top button by default. Tap top button to toggle load ON/OFF.\nInternal dimmer can be assigned to any button on the C\u2022L\u00ae Hybrid Keypad and can be programmed to be controlled by any keypad.\nCan be installed in either single location or multiple-location (with Remote Dimmer) installations.",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Keypad buttons are programmable to select scene or room preset levels or positions.<br>\n</li><li>At the press of a keypad button, lights fade ON or OFF to desired levels and shades/ draperies open or close to desired positions.<br>\n</li><li>Adjustable backlight intensity.<br>\n</li><li>Prepaid engraving included. Redeemable for one engraved Replacement Button Kit.<br>\n</li><li>Internal dimmer is assigned to top button by default. Tap top button to toggle load ON/OFF.<br>\n</li><li>Internal dimmer can be assigned to any button on the C\u2022L\u00ae Hybrid Keypad and can be programmed to be controlled by any keypad.<br>\n</li><li>Can be installed in either single location or multiple-location (with Remote Dimmer) installations.<br>\n</li></font></ul><p></p>",
+ "overview_text": "RadioRA\u00ae 2 C\u2022L\u00ae Hybrid Keypads function as a dimmer and keypad combined into a single device. C\u2022L\u00ae Hybrid Keypads are great for retro-fit applications since they eliminate the need to install two separate devices.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">RadioRA\u00ae 2 C\u2022L\u00ae Hybrid Keypads function as a dimmer and keypad combined into a single device. C\u2022L\u00ae Hybrid Keypads are great for retro-fit applications since they eliminate the need to install two separate devices. </font></p><p></p>",
+ "overview_paragraphs": [
+  "RadioRA\u00ae 2 C\u2022L\u00ae Hybrid Keypads function as a dimmer and keypad combined into a single device. C\u2022L\u00ae Hybrid Keypads are great for retro-fit applications since they eliminate the need to install two separate devices."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Keypad buttons are programmable to select scene or room preset levels or positions.",
+  "At the press of a keypad button, lights fade ON or OFF to desired levels and shades/ draperies open or close to desired positions.",
+  "Adjustable backlight intensity.",
+  "Prepaid engraving included. Redeemable for one engraved Replacement Button Kit.",
+  "Internal dimmer is assigned to top button by default. Tap top button to toggle load ON/OFF.",
+  "Internal dimmer can be assigned to any button on the C\u2022L\u00ae Hybrid Keypad and can be programmed to be controlled by any keypad.",
+  "Can be installed in either single location or multiple-location (with Remote Dimmer) installations."
+ ],
+ "price_lines": [
+  "Dealer Price:\t$269.45",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$624.00",
+  "$126.00",
+  "$163.28",
+  "$1,462.86",
+  "$2,137.14",
+  "$129.15",
+  "$129.11",
+  "$203.52",
+  "$67.35",
+  "$110.60"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:27:14"
+}

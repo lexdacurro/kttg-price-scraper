@@ -1,0 +1,3 @@
+(function(){var s=document.createElement('style');s.textContent='.kcp-off{display:none!important}.kcp{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:32px 0 8px}' +
+    '.kcp button{min-width:40px;height:40px;padding:0 14px;border-radius:100px;border:1px solid #e4e3dd;background:#fff;color:#151518;font:600 14px/1 Geist,sans-serif;cursor:pointer}' +
+    '.kcp button.is-on{background:#224291;border-color:#224291;color:#fff}.kcp button:disabled{opacity:.35;cursor:default}.kcp span{font:500 13px/1 Geist,sans-serif;color:#6e6d73;width:100%;text-align:center;margin-top:6px}';document.head.appendChild(s)})();

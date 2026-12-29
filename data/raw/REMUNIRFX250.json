@@ -1,0 +1,46 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=REMUNIRFX250&page=products&searchcode=N",
+ "title": "URC RFX-250 | RF Antenna Module* Special Order",
+ "part21": "REMUNIRFX250",
+ "manufacturer": "Universal Remote",
+ "mfr_pn": "RFX-250",
+ "ship_weight": "1",
+ "dimensions": "H:1.50 x W:2.50 x D:1.00",
+ "image": "https://21stcenturydist.com/wce/rfx-250a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/rfx-250a_SO.png",
+ "brand_url": "www.universalremote.com",
+ "specs_text": "UNIVERSAL REMOTE RFX-250 Antenna Module\nRFX-250 package includes: 1 - RFX-250 RF Sensor, 1 - Wall Mount\nPlate with four screws, 1 - 10' Connecting Cable, and Installation Manual\nRF Freq: 418MHz\nRange: RF - Up to 100 feet\nApproximate range will vary depending upon operational and\nenvironmental conditions\nIncludes power supply\nDimension (WxHxD): 2.5\" x 1.5\" x 1.0\"\nWeight: 3.5 oz.",
+ "features_text": "Variable IR output matches rear panel inputs\nExpand operating range up to 100'\nWorks with MX-350, MX-650, MX-850 and TX-1000 remotes only\nReceives narrow band RF signals via the RFX-250 RF sensor\nRFX-250 displays RF interference via a bright red LED which flickers when interference is present\nPower up to three RFX-250 RF sensors connected in parallel to the RF input connector\nRF frequency: 418MHz",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Variable IR output matches rear panel inputs<br>\n</li><li>Expand operating range up to 100'<br>\n</li><li>Works with MX-350, MX-650, MX-850 and TX-1000 remotes only<br>\n</li><li>Receives narrow band RF signals via the RFX-250 RF sensor <br>\n</li><li>RFX-250 displays RF interference via a bright red LED which flickers when interference is present<br>\n</li><li>Power up to three RFX-250 RF sensors connected in parallel to the RF input connector<br>\n</li><li>RF frequency: 418MHz<br>\n</li></font></ul><p></p>",
+ "overview_text": "The RFX-250 uses Narrow Band RF and is perfectly tuned and matched to operate with the MX-3000, TX-1000, MX-950 and MX-900 remote controls. Its compact size enables the RFX-250 to be placed out of sight. The Universal Remote RFX-250 Antenna Module is an RF sensor that works in conjunction with the MSC-400 Master System Controller and the MRF-350 base station. The RFX-250 receives RF signals from a compatible remote control and transmits these commands back to the base station. The Universal Remote RFX-250 utilizes Advanced-Narrow-Band receiving circuitry, which minimizes RF interference and provides a greater transmitting range (up to 100'), thus providing a very stable and reliable RF signal.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">The RFX-250 uses Narrow Band RF and is perfectly tuned and matched to operate with the MX-3000, TX-1000, MX-950 and MX-900 remote controls. Its compact size enables the RFX-250 to be placed out of sight. The Universal Remote RFX-250 Antenna Module is an RF sensor that works in conjunction with the MSC-400 Master System Controller and the MRF-350 base station. The RFX-250 receives RF signals from a compatible remote control and transmits these commands back to the base station. The Universal Remote RFX-250 utilizes Advanced-Narrow-Band receiving circuitry, which minimizes RF interference and provides a greater transmitting range (up to 100'), thus providing a very stable and reliable RF signal.       </font></p><p></p>",
+ "overview_paragraphs": [
+  "The RFX-250 uses Narrow Band RF and is perfectly tuned and matched to operate with the MX-3000, TX-1000, MX-950 and MX-900 remote controls. Its compact size enables the RFX-250 to be placed out of sight. The Universal Remote RFX-250 Antenna Module is an RF sensor that works in conjunction with the MSC-400 Master System Controller and the MRF-350 base station. The RFX-250 receives RF signals from a compatible remote control and transmits these commands back to the base station. The Universal Remote RFX-250 utilizes Advanced-Narrow-Band receiving circuitry, which minimizes RF interference and provides a greater transmitting range (up to 100'), thus providing a very stable and reliable RF signal."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Variable IR output matches rear panel inputs",
+  "Expand operating range up to 100'",
+  "Works with MX-350, MX-650, MX-850 and TX-1000 remotes only",
+  "Receives narrow band RF signals via the RFX-250 RF sensor",
+  "RFX-250 displays RF interference via a bright red LED which flickers when interference is present",
+  "Power up to three RFX-250 RF sensors connected in parallel to the RF input connector",
+  "RF frequency: 418MHz"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$60.00",
+  "Suggested Retail:\t$100.00",
+  "MAP:\t$100.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:31:03"
+}

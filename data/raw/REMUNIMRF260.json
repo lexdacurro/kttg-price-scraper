@@ -1,0 +1,49 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=REMUNIMRF260&page=products&searchcode=N",
+ "title": "URC MRF-260 | Complete Control - 4 Port RF to IR Base Station (418 MHz)",
+ "part21": "REMUNIMRF260",
+ "manufacturer": "Universal Remote",
+ "mfr_pn": "MRF-260",
+ "ship_weight": "1",
+ "dimensions": "H:3.50 x W:5.00 x D:1.20",
+ "image": "https://21stcenturydist.com/wce/mrf-260a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/mrf-260a.png",
+ "brand_url": "www.universalremote.com",
+ "specs_text": "UNIVERSAL REMOTE MRF-260 RF Base Station\n4 Emitter Outputs\nRF Freq: 418 MHz Narrow Band RF\nRange: RF - Up to 100 feet\nIR (line of sight) - Up to 60 feet with the front IR blaster ON.\nApproximate range will vary depending upon operational and environmental conditions\nIR Flasher: 3.5mm Mono Mini Jack\nPower Supply: 9V DC (AC Adapter included)\nWarranty: 1 year parts & labor when purchased from an authorized dealer\nDimensions (WxHxD): 5\" x 3.5\" x 1.2\" (w/o antenna)\nWeight: 1.3lbs",
+ "features_text": "Compatible with all URC remotes\nRF Addressible\nIR Routing\nTwo (2) Fixed IR Output\nTwo (2) Variable IR Outputs\nFour (4) IR emitters with 3 meter cable",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Compatible with all URC remotes<br>\n</li><li>RF Addressible<br>\n</li><li>IR Routing<br>\n</li><li>Two (2) Fixed IR Output<br>\n</li><li>Two (2) Variable IR Outputs<br>\n</li><li>Four (4) IR emitters with 3 meter cable<br>\n</li></font></ul><font size=\"3\" style=\"font-size: 1em;\"><br></font><p></p>",
+ "overview_text": "The MRF-260 is a compact, fully addressable RF base station compatible with URC?s many Narrow Band-equipped remote controls. The base station features an integrated Narrow Band receiver and antenna, two fixed line outputs for IR emitters, and two adjustable, or variable, line outputs. Each adjustable output can be matched to the IR input on any component that a standard IR repeater can operate.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">The MRF-260 is a compact, fully addressable RF base station compatible with URC?s many Narrow Band-equipped remote controls. The base station features an integrated Narrow Band receiver and antenna, two fixed line outputs for IR emitters, and two adjustable, or variable, line outputs. Each adjustable output can be matched to the IR input on any component that a standard IR repeater can operate.  <br><br> </font></p><p></p>",
+ "overview_paragraphs": [
+  "The MRF-260 is a compact, fully addressable RF base station compatible with URC?s many Narrow Band-equipped remote controls. The base station features an integrated Narrow Band receiver and antenna, two fixed line outputs for IR emitters, and two adjustable, or variable, line outputs. Each adjustable output can be matched to the IR input on any component that a standard IR repeater can operate."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Compatible with all URC remotes",
+  "RF Addressible",
+  "IR Routing",
+  "Two (2) Fixed IR Output",
+  "Two (2) Variable IR Outputs",
+  "Four (4) IR emitters with 3 meter cable"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$90.00",
+  "Suggested Retail:\t$170.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21",
+  "$190.00",
+  "$165.00",
+  "$330.00",
+  "$141.67",
+  "$173.00"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:31:09"
+}

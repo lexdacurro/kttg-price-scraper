@@ -1,0 +1,43 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=LITLUTRRDPROWH&page=products&searchcode=N",
+ "title": "Lutron RRD-PRO-WH | RA2 PRO LED+ Dimmer White",
+ "part21": "LITLUTRRDPROWH",
+ "manufacturer": "Lutron",
+ "mfr_pn": "RRD-PRO-WH",
+ "ship_weight": "1",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/rrdprowha.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/rrdprowha.png",
+ "brand_url": "www.lutron.com",
+ "specs_text": "Lutron RRD-PRO-WH | RA2 PRO LED+ Dimmer, White\nPower: 120 V~ 50/60 Hz\nDimmer/Switch/Fan Speed Control: 0.6 W\nRemote Dimmer/Switch: 0 W\nRegulatory Approvals: UL, cUL, NOM, FCC, IC, COFETEL, ANATEL\nEnvironment: Ambient operating temperature: 32 \u00b0F to 104 \u00b0F (0 \u00b0C to 40 \u00b0C), 0% to 90% humidity, non-condensing. Indoor use only.\nCommunications: Dimmers and switches communicate with the system through Radio Frequency (RF) and must be located within 30 ft (9 m) of a repeater. Remote dimmers/switches are not required to be within a specific range of a repeater. System devices operate on frequencies between 431.0 MHz and 437.0 MHz.\nESD Protection: Tested to withstand electrostatic discharge without damage or memory loss, in accordance with IEC 61000-4-2.\nSurge Protection: Tested to withstand surge voltages without damage or loss of operation, in accordance with IEEE C62.41-1991 Recommended Practice on Surge Voltages in Low-Voltage AC Power Circuits.\nRTISS Equipped: Circuitry compensates in real time for incoming line-voltage variations (neutral connection required). -PRO only.\nPower Fialure: Power failure memory: should power be interrupted, the control will return to its previous state when power is restored.\nMounting: Requires a U.S. wallbox. 31/2 in (89 mm) deep recommended, 21/4 in (57 mm) deep minimum.\nWiring: Uses conventional 3-way and 4-way wiring with mechanical toggle switches or accessory dimmers for remote operation. RRD-PRO requires accessory dimmers for remote operation. Mechanical switches are not supported.",
+ "features_text": "",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li><br>\n</li></font></ul><p></p>",
+ "overview_text": "RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system. Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched. Local fan speed controls are useful in locations where control of a single ceiling paddle fan is needed.\nRadioRA 2 Maestro dimmers incorporate advanced features such as fade-on/fade-off, delayed long fade-to-off, and rapid full-on.\nRadioRA 2 Maestro local controls include a Front Accessible Service Switch (FASS) for safe lamp replacement. RadioRA 2 Maestro local controls install in single pole or multi-location applications. Remote dimmers/switches are available for multi-location control.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system. Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched. Local fan speed controls are useful in locations where control of a single ceiling paddle fan is needed.    </font></p><p><font size=\"3\" style=\"font-size: 1em;\">\nRadioRA 2 Maestro dimmers incorporate advanced features such as fade-on/fade-off, delayed long fade-to-off, and rapid full-on.    </font></p><p><font size=\"3\" style=\"font-size: 1em;\">\nRadioRA 2 Maestro local controls include a Front Accessible Service Switch (FASS) for safe lamp replacement. RadioRA 2 Maestro local controls install in single pole or multi-location applications. Remote dimmers/switches are available for multi-location control. </font></p><p></p>",
+ "overview_paragraphs": [
+  "RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system. Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched. Local fan speed controls are useful in locations where control of a single ceiling paddle fan is needed.",
+  "RadioRA 2 Maestro dimmers incorporate advanced features such as fade-on/fade-off, delayed long fade-to-off, and rapid full-on.",
+  "RadioRA 2 Maestro local controls include a Front Accessible Service Switch (FASS) for safe lamp replacement. RadioRA 2 Maestro local controls install in single pole or multi-location applications. Remote dimmers/switches are available for multi-location control."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [],
+ "price_lines": [
+  "Dealer Price:\t$129.15",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21",
+  "$203.52",
+  "$110.60",
+  "$269.45",
+  "$163.74",
+  "$322.95"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:28:53"
+}

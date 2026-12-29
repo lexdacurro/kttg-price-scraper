@@ -1,0 +1,51 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=NETEERME11111&page=products&searchcode=N",
+ "title": "Eero ME11111 | Eero PRO 7 Wifi 7 Access Point",
+ "part21": "NETEERME11111",
+ "manufacturer": "Eero",
+ "mfr_pn": "ME11111",
+ "ship_weight": "1",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/me11111a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/me11111a.png",
+ "brand_url": "www.eero.com",
+ "specs_text": "Eero ME11111 | Eero 7 PRO Wifi 7 Access Point\nWi-Fi specifications:\nTri-band 2:2:2 Wi-Fi 7\nWireless speeds up to 3.9 Gbps\nWired speeds up to 4.7 Gbps\nCoverage up to 2,000 sq. ft\nWAN compatibility: DHCP, static IP, PPPoE, and internet, VLAN tagging\nFrequency bands and channel widths:\n2.4 GHz: 20, 40 Mhz\n5 GHz: 20, 40, 80, 160, 240 MHz\n6 GHz: 20, 40, 80, 160, 360 Mhz",
+ "features_text": "Coverage up to 2,000 sq. ft.\nPatented TrueMesh technology, combined with TrueRoam and TrueChannel, proactively keeps you connected to the fastest, most reliable wifi connection possible.\nSupport for IPv4, IPv6, UPnP, DHCP reservations, and port forwarding.\nWPA3 and WPA2 wireless encryption and automatic channel selection\nTwo auto-sensing 5 Gigabit Ethernet ports",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Coverage up to 2,000 sq. ft.<br>\n</li><li>Patented TrueMesh technology, combined with TrueRoam and TrueChannel, proactively keeps you connected to the fastest, most reliable wifi connection possible.<br>\n</li><li>Support for IPv4, IPv6, UPnP, DHCP reservations, and port forwarding.<br>\n</li><li>WPA3 and WPA2 wireless encryption and automatic channel selection<br>\n</li><li>Two auto-sensing 5 Gigabit Ethernet ports<br>\n</li></font></ul><p></p>",
+ "overview_text": "Wifi at the speed of life.\nOur patented TrueMesh software, combined with TrueRoam and TrueChannel, proactively keeps you on the most optimal and reliable wifi connection possible. Wireless speeds up to 3.9 Gbps and wired speeds up to 4.7 Gbps.\nIdeal for Gigabit(+) internet plans up to 5 Gbps.\nTwo auto-sensing 5 Gigabit Ethernet ports.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">Wifi at the speed of life.<br>  <br>  Our patented TrueMesh software, combined with TrueRoam and TrueChannel, proactively  keeps you on the most optimal and reliable wifi connection possible. Wireless speeds up to 3.9 Gbps and wired speeds up to 4.7 Gbps.<br>  <br>  </font></p><li><font size=\"3\" style=\"font-size: 1em;\">Ideal for Gigabit(+) internet plans up to 5 Gbps.  </font></li><li><font size=\"3\" style=\"font-size: 1em;\">Two auto-sensing 5 Gigabit Ethernet ports. </font><p><font size=\"3\" style=\"font-size: 1em;\"></font></p>\n\t\t\t\t\t\t\t</li>",
+ "overview_paragraphs": [
+  "Wifi at the speed of life. Our patented TrueMesh software, combined with TrueRoam and TrueChannel, proactively keeps you on the most optimal and reliable wifi connection possible. Wireless speeds up to 3.9 Gbps and wired speeds up to 4.7 Gbps."
+ ],
+ "overview_bullets": [
+  "Ideal for Gigabit(+) internet plans up to 5 Gbps.",
+  "Two auto-sensing 5 Gigabit Ethernet ports."
+ ],
+ "feature_bullets": [
+  "Coverage up to 2,000 sq. ft.",
+  "Patented TrueMesh technology, combined with TrueRoam and TrueChannel, proactively keeps you connected to the fastest, most reliable wifi connection possible.",
+  "Support for IPv4, IPv6, UPnP, DHCP reservations, and port forwarding.",
+  "WPA3 and WPA2 wireless encryption and automatic channel selection",
+  "Two auto-sensing 5 Gigabit Ethernet ports"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$196.00",
+  "Suggested Retail:\t$299.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$4,338.89",
+  "$3,944.44",
+  "$1,555.56",
+  "$1,011.11",
+  "$1,297.78",
+  "$348.00",
+  "$375.00",
+  "$209.00",
+  "$679.00",
+  "$173.00"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T20:51:59"
+}

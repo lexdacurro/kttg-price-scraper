@@ -1,0 +1,43 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=LITLUTLMJ16RDVB&page=products&searchcode=N",
+ "title": "Lutron LMJ-16R-DV-B | RF Relay Module with Softswitch Special Order",
+ "part21": "LITLUTLMJ16RDVB",
+ "manufacturer": "Lutron",
+ "mfr_pn": "LMJ-16R-DV-B",
+ "ship_weight": "1",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/lmj-16ra.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/lmj-16ra_SO.png",
+ "brand_url": "www.lutron.com",
+ "specs_text": "Lutron LMJ-16R-D-VB | PowerPak Relay Module\nCompatible Systems: RA2 Select, RadioRA 2, HomeWorks\nPower 120/277 V~ 50/60 Hz 16 A 0.5 HP at 120 V~ 1.5 HP at 277 V~ (LMJ- model)\n220\u2013240 V~ 50/60 Hz 16 A motor: 6 A (LMK-, LMM-, LMN-, LMQ- models)\nTypical Power Consumption: < 1.0 W, Typical power test conditions: all loads off, top LED on\nRegulatory Approvals: UL, UL 2043 Plenum Rated, FCC Approved. Complies with the limits for a Class B device, pursuant to Part 15 of the FCC rules: CSA, IC, NOM, ANATEL (LMJ- model) CE, TRA, CITC (LMK- model) WPC (LMN- model)\nEnvironment: Ambient operating temperature: 32 \u00b0F to 131 \u00b0F (0 \u00b0C to 55 \u00b0C) Ambient operating humidity: 0% to 90% humidity, non-condensing. Indoor use only.\nCommunications: Operates using Clear Connect RF technology for reliable wireless\ncommunication; refer to Models chart on page 1 for band frequency details.\nRF range is 30 ft (9 m) from repeaters. Contact Lutron for applications using foil-backed or metallic ceiling tiles.\nLoad Maximum load: 16 A general purpose. No minimum load requirements.\nLoad types include, but are not limited to: Incandescent, MLV, ELV, Resistive,\nInductive, Magnetic fluorescent, and Electronic fluorescent.\nSurge Protection: Tested to withstand surge voltages without damage or loss of operation, in accordance with IEEE C62.41-1991 Recommended Practice on Surge Voltages in Low-Voltage AC Power Circuits.\nMounting Mounts to an electrical junction box through a 1/2 in (21 mm trade size) knockout opening.\nWarranty www.lutron.com/TechnicalDocumentLibrary/Warranty.pdf",
+ "features_text": "Lutron patented Softswitch technology prevents arcing of relay contacts, extending product lifetime.\nVarious operating voltages available\u2014refer to Models chart below for details on voltage requirements.\nCapable of switching 16 A of general-purpose loads.\nUtilizes Lutron Clear Connect RF technology\u2014refer to Models chart below for frequency band data and Lutron system compatibility.\nMounts to an electrical junction box through a 1/2 in (21 mm trade-size) knockout opening.\nComplies with requirements for use in a compartment handling environmental air (plenum) per NEC\u00ae 2011 300.22(C)(3) (LMJ- model only).",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>Lutron patented Softswitch technology prevents arcing of relay contacts, extending product lifetime.<br>\n</li><li>Various operating voltages available\u2014refer to Models chart below for details on voltage requirements.<br>\n</li><li>Capable of switching 16 A of general-purpose loads.<br>\n</li><li>Utilizes Lutron Clear Connect RF technology\u2014refer to Models chart below for frequency band data and Lutron system compatibility.<br>\n</li><li>Mounts to an electrical junction box through a 1/2 in (21 mm trade-size) knockout opening.<br>\n</li><li>Complies with requirements for use in a compartment handling environmental air (plenum) per NEC\u00ae 2011 300.22(C)(3) (LMJ- model only).\t<br>\n</li></font></ul><p></p>",
+ "overview_text": "The RF relay module with Softswitch is a radio frequency (RF) device that uses Lutron patented Softswitch technology to control up to 16 A of general-purpose loads based on input from RA2 Select, RadioRA 2, and HomeWorks systems.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">The RF relay module with Softswitch is a radio frequency (RF) device that uses Lutron patented Softswitch technology to control up to 16 A of general-purpose loads based on input from RA2 Select, RadioRA 2, and HomeWorks systems.    </font></p><p></p>",
+ "overview_paragraphs": [
+  "The RF relay module with Softswitch is a radio frequency (RF) device that uses Lutron patented Softswitch technology to control up to 16 A of general-purpose loads based on input from RA2 Select, RadioRA 2, and HomeWorks systems."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "Lutron patented Softswitch technology prevents arcing of relay contacts, extending product lifetime.",
+  "Various operating voltages available\u2014refer to Models chart below for details on voltage requirements.",
+  "Capable of switching 16 A of general-purpose loads.",
+  "Utilizes Lutron Clear Connect RF technology\u2014refer to Models chart below for frequency band data and Lutron system compatibility.",
+  "Mounts to an electrical junction box through a 1/2 in (21 mm trade-size) knockout opening.",
+  "Complies with requirements for use in a compartment handling environmental air (plenum) per NEC\u00ae 2011 300.22(C)(3) (LMJ- model only)."
+ ],
+ "price_lines": [
+  "Dealer Price:\t$117.35",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$4,338.89",
+  "$3,944.44",
+  "$1,555.56",
+  "$1,011.11",
+  "$1,297.78"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:30:35"
+}

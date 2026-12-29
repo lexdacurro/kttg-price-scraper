@@ -1,0 +1,47 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=REMUNIMRF350&page=products&searchcode=N",
+ "title": "URC MRF-350 | Complete Control - 6 Port RF to IR Base Station with RFX-250 (418 MHz)",
+ "part21": "REMUNIMRF350",
+ "manufacturer": "Universal Remote",
+ "mfr_pn": "MRF-350",
+ "ship_weight": "2",
+ "dimensions": "H:3.87 x W:8.50 x D:1.37",
+ "image": "https://21stcenturydist.com/wce/mrf-350a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/mrf-350a.png",
+ "brand_url": "www.universalremote.com",
+ "specs_text": "UNIVERSAL REMOTE MRF350 Addressable RF Base\n6-Emitter Outputs\n\"No More Pointing\"\nRF Addressable\nIR Routing\nExpand operating range up to 100 feet\nCompatible with all URC remotes\nCompatible RF Sensors (antennas): RFX-250 only.\nWeight: 4 oz (Mounting bracket and six emitter/flashers included)\nRF Freq: 418MHz\nRange: RF - Up to 100 feet.\nIR Flasher: Outputs: 3.5mm Mono Mini Jack\nDimensions (WxHxD): 8.5\" x 3.875\" x 1.375\"",
+ "features_text": "\"No More Pointing\"\n\"RF Addressable\n\"IR Routing\n\"Expand operating range up to 100 feet",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>\"No More Pointing\"<br>\n</li><li>\"RF Addressable<br>\n</li><li>\"IR Routing<br>\n</li><li>\"Expand operating range up to 100 feet<br>\n</li></font></ul><font size=\"3\" style=\"font-size: 1em;\"><br></font><p></p>",
+ "overview_text": "With Universals improved spurious adjacent signal rejection The MRF-350 receives Narrow Band RF (radio frequency) signals via the RFX-250 RF Sensor (antenna module). The RFX-250 displays RF interference via a bright red LED which flickers when interference is present. Simply relocate the RFX-250 out of the interference area to resolve the problem. Expand range by adding RFX-250 RF Sensors in remote areas The MRF-350 can power up to three RFX-250 RF Sensors connected in parallel to the RF Input connector. Variable IR output matches rear panel inputs The MRF-350 is equipped with adjustable IR line outputs. Each output can be individually matched to rear panel IR inputs on any component that is designed to be operated by a standard IR repeater. The outputs utilize a 3.5 mm jack.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">With Universals improved spurious adjacent signal rejection The MRF-350 receives Narrow Band RF (radio frequency) signals via the RFX-250 RF Sensor (antenna module). The RFX-250 displays RF interference via a bright red LED which flickers when interference is present. Simply relocate the RFX-250 out of the interference area to resolve the problem. Expand range by adding RFX-250 RF Sensors in remote areas The MRF-350 can power up to three RFX-250 RF Sensors connected in parallel to the RF Input connector. Variable IR output matches rear panel inputs The MRF-350 is equipped with adjustable IR line outputs. Each output can be individually matched to rear panel IR inputs on any component that is designed to be operated by a standard IR repeater. The outputs utilize a 3.5 mm jack.   </font></p><p></p>",
+ "overview_paragraphs": [
+  "With Universals improved spurious adjacent signal rejection The MRF-350 receives Narrow Band RF (radio frequency) signals via the RFX-250 RF Sensor (antenna module). The RFX-250 displays RF interference via a bright red LED which flickers when interference is present. Simply relocate the RFX-250 out of the interference area to resolve the problem. Expand range by adding RFX-250 RF Sensors in remote areas The MRF-350 can power up to three RFX-250 RF Sensors connected in parallel to the RF Input connector. Variable IR output matches rear panel inputs The MRF-350 is equipped with adjustable IR line outputs. Each output can be individually matched to rear panel IR inputs on any component that is designed to be operated by a standard IR repeater. The outputs utilize a 3.5 mm jack."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "\"No More Pointing\"",
+  "\"RF Addressable",
+  "\"IR Routing",
+  "\"Expand operating range up to 100 feet"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$150.00",
+  "Suggested Retail:\t$270.00",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21",
+  "$190.00",
+  "$679.00",
+  "$330.00",
+  "$300.00",
+  "$348.00"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:31:12"
+}

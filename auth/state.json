@@ -1,0 +1,95 @@
+{
+  "cookies": [
+    {
+      "name": "21st-affinityCORS",
+      "value": "3f4d753a1454cd7d63a4dc1dfe0669bf",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "21st-affinity",
+      "value": "3f4d753a1454cd7d63a4dc1dfe0669bf",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CFID",
+      "value": "46290099",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064413.460648,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CFTOKEN",
+      "value": "c5236448b6e61c3b-7C04570D-C3CC-F83A-CDFDE530CC0FCEBA",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064413.460673,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.2040928908.1795504414",
+      "domain": ".21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064446.20313,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLIENTUUID",
+      "value": "F8655E07%2D9A68%2D77C1%2DDF1F07B82ED18A66",
+      "domain": ".21stcenturydist.com",
+      "path": "/",
+      "expires": 1803280446.13128,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CFCLIENT_CATALOG",
+      "value": "logo%3DNONE%23show%5Ftotal%3DY%23commercial%3DN%23search%5Fvpartno%3Doff%23showclearance%3DYes%23show%5Fretail%3DY%23show%5Fcustlogo%3DY%23show%5Femail%3DY%23msrp%3DYes%23email%3Dservice%40kirkthetvguy%2Ecom%23orders%3D0%23maxlines%3D100%23costs%3DYes%23menu%3D%20%23maint%3D0%23authlevel%3D1%20%20%20%20%20%20%20%20%20%23map%3DYes%23security%3DY%23show%5Flogo%3DY%23b2b%3D%20%20%23search%5Fitem%3Doff%23custno%3D11107%23show%5Faddress%3DY%23ordering%3D0%23pricelevel%3D3%20%20%20%20%20%20%20%20%20%23pointsreg%3D%23invlevel%3D2%20%20%20%20%20%20%20%20%20%23show%5Fmanufact%3DY%23show%5Fmsrp%3DY%23endrow%3D5000%23initials%3D%20%20%23editmode%3DN%23seenit%3D%23startrow%3D1%23graphics%3DY%23user%3D%20%23mgrlvl%3D3%23show%5Fvpartno%3DY%23auth%3DNO%23company%3DKIRK%20THE%20TV%20GUY%23web%5Fmaint%3D0%23last%3D11%2F24%2F2026%23show%5Fqty%3DY%23authorized%3DYES%23bstock%3D%23productpage%3DSPECS%23passw%3D%23quotenu%3D0%23mysite%3DN%23name%3D%23scheme%3DDEFAULT%23pass%3D%23av%3DY%23ar%3D0%23ap%3D0%23show%5Fphone%3DY%23search%5Fdescrip%3Don%23dealer%3D0%23show%5Fimage%3DY%23purch%3D0%23terr%3D%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%23view%3DCart%23search%5Fdescdet%3Doff%23purchasing%3D0%23city%3DFAYETTEVILLE%23warehouse%3D0%23show%5Fweb%3DY%23invoicing%3D0%23inventory%3D%23clearance%3D%23sale%3D%23sonyaudit%3DN%23showqty%3DN%23showsale%3DYes%23show%5Ffax%3DY%23ashowbstock%3DYes%23state%3DGA%23show%5Fdescrip%3DY%23",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064446.131649,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CFGLOBALS",
+      "value": "urltoken%3DCFID%23%3D46290099%26CFTOKEN%23%3Dc5236448b6e61c3b%2D7C04570D%2DC3CC%2DF83A%2DCDFDE530CC0FCEBA%23lastvisit%3D%7Bts%20%272026%2D11%2D24%2002%3A14%3A06%27%7D%23hitcount%3D4%23timecreated%3D%7Bts%20%272026%2D11%2D24%2002%3A13%3A31%27%7D%23cftoken%3Dc5236448b6e61c3b%2D7C04570D%2DC3CC%2DF83A%2DCDFDE530CC0FCEBA%23cfid%3D46290099%23",
+      "domain": "21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064446.132021,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_16VHTMNM7J",
+      "value": "GS2.1.s1795504413$o1$g1$t1795504446$j27$l0$h0",
+      "domain": ".21stcenturydist.com",
+      "path": "/",
+      "expires": 1830064446.207527,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

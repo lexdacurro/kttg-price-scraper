@@ -1,0 +1,39 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=LITLUTRRD8SDVWH&page=products&searchcode=N",
+ "title": "Lutron RRD-8S-DV-WH | White RadioRA2 8 Amp Dual Voltage Switch Special Order",
+ "part21": "LITLUTRRD8SDVWH",
+ "manufacturer": "Lutron",
+ "mfr_pn": "RRD-8S-DV-WH",
+ "ship_weight": "2",
+ "dimensions": "Not Available",
+ "image": "https://21stcenturydist.com/wce/rrd-8s-a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/rrd-8s-a_SO.png",
+ "brand_url": "www.lutron.com",
+ "specs_text": "Lutron RRD-8S-DV-WH RadioRA2 8 Amp Dual Voltage Switch White\nPower\n120'277 V 50/60 Hz\nTypical Power Consumption\nDimmer/Switch: 0.2 W\nTest conditions: load is off and nightlight mode is enabled.\nRemote Dimmer/Switch: 0 W\nTest conditions: load is off.\nRegulatory Approvals\nUL, CSA (all except -6NA), NOM, FCC, IC, COFETEL\nEnvironment\nAmbient operating temperature: 32 \u00c2\u00b0F to 104 \u00c2\u00b0F (0 \u00c2\u00b0C to 40 \u00c2\u00b0C),\n0% to 90% humidity, non-condensing. Indoor use only.\nCommunications\nDimmers and switches communicate with the system through Radio\nFrequency (RF) and must be located within 30 ft (9 m) of a repeater.\nRemote dimmers / switches are not required to be within a specific\nrange of a repeater. System devices operate on frequencies between\n431.0 MHz and 437.0 MHz.\nESD Protection\nTested to withstand electrostatic discharge without damage or memory\nloss, in accordance with IEC 61000-4-2.\nSurge Protection\nTested to withstand surge voltages without damage or loss of operation,\nin accordance with IEEE C62.41-1991 Recommended Practice on Surge Voltages in Low-Voltage AC Power Circuits.\nPower Failure\nPower failure memory: should power be interrupted, the control will\nreturn to its previous state when power is restored.\nMounting\nRequires a U.S. wallbox. 3\u00c2\u00bd in (89 mm) deep recommended, 2\u00c2\u00bc in\n(57 mm) deep minimum.\nWiring\nUses conventional 3-way and 4-way wiring.\nWarranty\n1 Year Limited Warranty. http://www.lutron.com/resiinfo",
+ "features_text": "On a single-tap, lights or motors turn ON or OFF.\nNeutral and two-wire switches available.",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<li>On a single-tap, lights or motors turn ON or OFF.<br>\n</li><li>Neutral and two-wire switches available.<br>\n</li></font></ul><p></p>",
+ "overview_text": "RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system. Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system.  Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched. </font></p><p></p>",
+ "overview_paragraphs": [
+  "RadioRA 2 Maestro local controls function much like standard dimmers and switches, but can be controlled as part of a lighting control system. Local lighting controls are useful in locations where single circuits of lighting need to be dimmed or switched."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "On a single-tap, lights or motors turn ON or OFF.",
+  "Neutral and two-wire switches available."
+ ],
+ "price_lines": [
+  "Dealer Price:\t$135.29",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$22,000.00",
+  "$19,166.67",
+  "$14,772.73",
+  "$11,055.56",
+  "$9,886.21"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:30:23"
+}

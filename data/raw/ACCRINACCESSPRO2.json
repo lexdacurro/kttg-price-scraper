@@ -1,0 +1,49 @@
+{
+ "url": "https://21stcenturydist.com/default.cfm?itemsearch=ACCRINACCESSPRO2&page=products&searchcode=N",
+ "title": "Ring B08MVJ2YFT | Access Controller Pro 2",
+ "part21": "ACCRINACCESSPRO2",
+ "manufacturer": "RING",
+ "mfr_pn": "B08MVJ2YFT",
+ "ship_weight": "2",
+ "dimensions": "H:2.40 x W:2.90 x D:0.87",
+ "image": "https://21stcenturydist.com/wce/b08mvj2a.png",
+ "thumbnail": "https://21stcenturydist.com/wce/thumbnails/b08mvj2a.png",
+ "brand_url": "www.ring.com",
+ "specs_text": "Ring B08MVJ2YFT | Access Controller Pro 2\nDimensions: 2.9\" X 2.4\" X 0.87\"\nAvailable Colors: Black\nFeatures:\n1-gate/door actuation via Wiegand interface\n1-gate/door actuation via Normally Open relay\nIndirect control of door release through postal switch or request-to-exit interface\nPower: Device: USB - 5VDC/0.8A or Terminal - 10-24VAC/DC (4W Peak Power)\nAdapter Input: 100-240V ~0.3A 50/60GHz\nAdapter Output: 5.2V AC 1.8A\nConnectivity: Ethernet and onboard eSIM (cellular) on same device. eSIM has WW connectivity [Cellular: LTE CAT-M1 with GPRS/2G fallback].\nRelay Rating: 32V / 2 Amp\nOperating Humidity: 5% to 90%\nOperating Temperature: -20 Celsius to +65 Celcius\nBox Includes\n(1) Ring Access Controller Pro v2 Device\n(1) 8 pin screw type plug-in connector\n(1) USB 5V DC wall supply\n(1) micro USB cable\n(4) Cable labels\n(2) Double sided mounting tape\n(1) Puck Antenna\n(1) Installation guide\nTools required: Wires (18-22 AWG)/ Cables for connector terminals; Precision flathead screwdriver; Wire strippers; Optional: RJ45 Ethernet Cable (length less than or equal to 3 meters); Optional: PVC Junction Box (if installed outside of the call box or existing junction box)",
+ "features_text": "One-Touch Smart Access\nAllows you to control your gate remotely from the Ring app, and authorize additional users via the Shared Access feature.\nBuilt-In Connectivity\nConnects to your existing ethernet connection or onboard cellular network at no additional cost.\nWorks With Ring Products\nConnects to Ring Video Doorbells and Security Cameras, so you can see who's at your gate from anywhere.\nIn-Gate Delivery with Amazon Key\nReceive Amazon deliveries safely inside your gate with Amazon Key In-Gate Delivery. 1Amazon Key In-Gate Delivery is available in select zip codes nationwide for eligible packages.",
+ "features_html": "<p><font size=\"3\" style=\"font-size: 1em;\"></font></p><ul><font size=\"3\" style=\"font-size: 1em;\"><br>\n<b>One-Touch Smart Access</b><br>\nAllows you to control your gate remotely from the Ring app, and authorize additional users via the Shared Access feature.<br>\n<br>\n<b>Built-In Connectivity</b><br>\nConnects to your existing ethernet connection or onboard cellular network at no additional cost.<br>\n<br>\n<b>Works With Ring Products</b><br>\nConnects to Ring Video Doorbells and Security Cameras, so you can see who's at your gate from anywhere.<br>\n<br>\n<b>In-Gate Delivery with Amazon Key</b><br>\nReceive Amazon deliveries safely inside your gate with Amazon Key In-Gate Delivery. 1Amazon Key In-Gate Delivery is available in select zip codes nationwide for eligible packages. <br>\n</font></ul><p></p>",
+ "overview_text": "Unlock your gate from the Ring app anytime, anywhere. Receive Amazon packages securely inside your gate for free with Amazon Key In-Gate Delivery.1 Connect to an optional Ring Video Doorbell or Security Camera to see, hear, and speak to visitors before letting them in. Share Access Controller Pro 2 with other users via the Ring app. Existing electric gate required.\nProfessional installation recommended. A professional installer can adhere to electrical wiring best practices and building codes in your area. Please reach out to your original access control system installer or a trusted local technician for support.\nThis device is only supported for use within the United States.",
+ "overview_html": "<p><font size=\"3\" style=\"font-size: 1em;\">Unlock your gate from the Ring app anytime, anywhere. Receive Amazon packages securely inside your gate for free with Amazon Key In-Gate Delivery.1 Connect to an optional Ring Video Doorbell or Security Camera to see, hear, and speak to visitors before letting them in. Share Access Controller Pro 2 with other users via the Ring app. Existing electric gate required.    </font></p><p><font size=\"3\" style=\"font-size: 1em;\">\nProfessional installation recommended. A professional installer can adhere to electrical wiring best practices and building codes in your area. Please reach out to your original access control system installer or a trusted local technician for support.    </font></p><p><font size=\"3\" style=\"font-size: 1em;\">\nThis device is only supported for use within the United States. </font></p><p></p>",
+ "overview_paragraphs": [
+  "Unlock your gate from the Ring app anytime, anywhere. Receive Amazon packages securely inside your gate for free with Amazon Key In-Gate Delivery.1 Connect to an optional Ring Video Doorbell or Security Camera to see, hear, and speak to visitors before letting them in. Share Access Controller Pro 2 with other users via the Ring app. Existing electric gate required.",
+  "Professional installation recommended. A professional installer can adhere to electrical wiring best practices and building codes in your area. Please reach out to your original access control system installer or a trusted local technician for support.",
+  "This device is only supported for use within the United States."
+ ],
+ "overview_bullets": [],
+ "feature_bullets": [
+  "One-Touch Smart Access",
+  "Built-In Connectivity",
+  "Works With Ring Products",
+  "In-Gate Delivery with Amazon Key"
+ ],
+ "price_lines": [
+  "Dealer Price:\t$247.05",
+  "Suggested Retail:\t$299.99",
+  "Dec. 02 \u00a0\u00a0\t1067304\u00a0\u00a0\t$4,002.26",
+  "Dec. 02 \u00a0\u00a0\t1067307\u00a0\u00a0\t$2,718.57",
+  "Dec. 02 \u00a0\u00a0\t1067414\u00a0\u00a0\t$600.00",
+  "Nov. 30 \u00a0\u00a0\t1066323\u00a0\u00a0\t$10,735.13",
+  "$572.00",
+  "$482.76",
+  "$5.55",
+  "$7.03",
+  "$352.00",
+  "$203.52",
+  "$197.05",
+  "$373.50",
+  "$350.00",
+  "$201.17"
+ ],
+ "logged_in": true,
+ "scraped_at": "2026-12-05T21:05:25"
+}
